@@ -18,24 +18,3 @@ I am currently pursuing my Ph.D. in Software Engineering at **Northwest Universi
 
 My research interests primarily focus on **3D Reconstruction** and **Inverse Rendering**.
 
----
-
-## Publications
-
-**1.** Realistic Mobile Augmented Reality Based on Hardware-Accelerated Ray Tracing. *Computers & Graphics · 第三作者*
-
-**2.** GHPT: Real-Time Relightable Gaussian Splatting Using Hybrid Path Tracing. *CVPR 2026 · 共同第一作者*
-
----
-
-## Research Interests
-
-<p>
-<img src="https://img.shields.io/badge/3D_Reconstruction-344D68?style=flat-square" />
-<img src="https://img.shields.io/badge/Inverse_Rendering-456582?style=flat-square" />
-</p>
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=85&section=footer&color=0:476582,100:101828" width="100%"/>
-</div>
