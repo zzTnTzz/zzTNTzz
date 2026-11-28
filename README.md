@@ -1,16 +1,24 @@
-## Hi there 👋
+# TNT
 
-<!--
-**zzTnTzz/zzTNTzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Ph.D. Student | Computer Graphics & Computer Vision**
 
-Here are some ideas to get you started:
+### About Me
+- Ph.D. Student in Software Engineering @ NUW
+- B.Eng. in Software Engineering @ XPU
+- Research Interests: 3D Reconstruction, Inverse Rendering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Publications
+**GHPT: Real-Time Relightable Gaussian Splatting Using Hybrid Path Tracing**
+
+- CVPR 2026 | CCF-A
+- Co-first Author
+
+### Research Interests
+- 3D Gaussian Splatting (3DGS)
+- 3D Reconstruction
+- Inverse Rendering
+- Neural Rendering
+- Real-Time Relighting
+
+### Contact
+- GitHub: [TNT](https://github.com/YOUR_USERNAME)
